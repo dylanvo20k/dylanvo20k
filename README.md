@@ -1,7 +1,6 @@
 # Dylan Vo
 
-Computer science student at Northeastern University, concentrating in artificial intelligence. I'm interning on Apple's Foundation Models framework team.
-
+Hai! My name is Dylan and I'm currently a senior at Northeastern University studying Computer Science and concentrating in Artificial Intelligence. I've finished two internships at Apple on the Foundation Models Framework team, and ever since, I've been very interested in on-device AI. 
 ## Projects
 
 - [Multitab for Mac](https://github.com/dylanvo20k/multitab-mac): a read-only Reddit gallery for macOS, in SwiftUI. Each tab is a feed of only images, GIFs, and videos.
